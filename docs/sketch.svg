@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" width="1400" height="800" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#5a62dd" stroke-width="1"/></pattern></defs><rect width="1400" height="800" fill="#3133A3"/><rect width="1400" height="800" fill="url(#g)" opacity=".45"/>
+<text x="60" y="72" font-size="44" fill="#fff" font-weight="700" text-anchor="start">Petti</text>
+<text x="185" y="70" font-size="24" fill="#FFB053" font-weight="400" text-anchor="start">Old family papers in. A claim you can file out.</text>
+<text x="190" y="130" font-size="24" fill="#fff" font-weight="700" text-anchor="middle">1. Photograph</text>
+<rect x="60" y="150" width="260" height="450" rx="26" fill="none" stroke="#fff" stroke-width="2.5" />
+<path d="M165 170h50" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<text x="530" y="130" font-size="24" fill="#fff" font-weight="700" text-anchor="middle">2. Money map</text>
+<rect x="400" y="150" width="260" height="450" rx="26" fill="none" stroke="#fff" stroke-width="2.5" />
+<path d="M505 170h50" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<text x="870" y="130" font-size="24" fill="#fff" font-weight="700" text-anchor="middle">3. Puzzles</text>
+<rect x="740" y="150" width="260" height="450" rx="26" fill="none" stroke="#fff" stroke-width="2.5" />
+<path d="M845 170h50" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<text x="1210" y="130" font-size="24" fill="#fff" font-weight="700" text-anchor="middle">4. Claim pack</text>
+<rect x="1080" y="150" width="260" height="450" rx="26" fill="none" stroke="#fff" stroke-width="2.5" />
+<path d="M1185 170h50" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<path d="M332 375h54m-14-12l14 12-14 12" fill="none" stroke="#FFB053" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M672 375h54m-14-12l14 12-14 12" fill="none" stroke="#FFB053" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1012 375h54m-14-12l14 12-14 12" fill="none" stroke="#FFB053" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="90" y="200" width="200" height="80" rx="10" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="106" y="234" font-size="19" fill="#fff" font-weight="700" text-anchor="start">Passbook</text>
+<text x="106" y="260" font-size="16" fill="#D5DAFF" font-weight="400" text-anchor="start">Tamil</text>
+<rect x="90" y="300" width="200" height="80" rx="10" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="106" y="334" font-size="19" fill="#fff" font-weight="700" text-anchor="start">FD receipt</text>
+<text x="106" y="360" font-size="16" fill="#D5DAFF" font-weight="400" text-anchor="start">English</text>
+<rect x="90" y="400" width="200" height="80" rx="10" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="106" y="434" font-size="19" fill="#fff" font-weight="700" text-anchor="start">Passbook</text>
+<text x="106" y="460" font-size="16" fill="#D5DAFF" font-weight="400" text-anchor="start">Hindi</text>
+<rect x="90" y="520" width="200" height="50" rx="10" fill="#FFB053" stroke="#FFB053" stroke-width="2.5" />
+<text x="190" y="552" font-size="19" fill="#131313" font-weight="700" text-anchor="middle">Add a photo</text>
+<text x="430" y="215" font-size="17" fill="#D5DAFF" font-weight="400" text-anchor="start">To look for</text>
+<text x="430" y="256" font-size="34" fill="#FFB053" font-weight="700" text-anchor="start">₹3,40,000</text>
+<rect x="422" y="285" width="216" height="76" rx="10" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="436" y="317" font-size="18" fill="#fff" font-weight="700" text-anchor="start">Vijaya Bank</text>
+<text x="436" y="343" font-size="15" fill="#D5DAFF" font-weight="400" text-anchor="start">FD, 1998, ₹40,000</text>
+<rect x="422" y="377" width="216" height="76" rx="10" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="436" y="409" font-size="18" fill="#fff" font-weight="700" text-anchor="start">Canara Bank</text>
+<text x="436" y="435" font-size="15" fill="#D5DAFF" font-weight="400" text-anchor="start">Savings, ₹12,000</text>
+<rect x="422" y="469" width="216" height="76" rx="10" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="436" y="501" font-size="18" fill="#fff" font-weight="700" text-anchor="start">Indian Bank</text>
+<text x="436" y="527" font-size="15" fill="#D5DAFF" font-weight="400" text-anchor="start">FD, 2004, ₹2,88,000</text>
+<text x="530" y="584" font-size="14" fill="#D5DAFF" font-weight="400" text-anchor="middle">sample values</text>
+<rect x="762" y="195" width="216" height="130" rx="10" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="776" y="226" font-size="18" fill="#fff" font-weight="700" text-anchor="start">Vijaya Bank</text>
+<text x="776" y="252" font-size="15" fill="#D5DAFF" font-weight="400" text-anchor="start">merged into</text>
+<text x="776" y="282" font-size="18" fill="#FFB053" font-weight="700" text-anchor="start">Bank of Baroda</text>
+<text x="776" y="308" font-size="15" fill="#D5DAFF" font-weight="400" text-anchor="start">Ask there</text>
+<rect x="762" y="345" width="216" height="220" rx="10" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="776" y="376" font-size="18" fill="#fff" font-weight="700" text-anchor="start">Same person?</text>
+<text x="776" y="408" font-size="17" fill="#fff" font-weight="400" text-anchor="start">S. Raman</text>
+<text x="776" y="434" font-size="17" fill="#fff" font-weight="400" text-anchor="start">Raman Subramanian</text>
+<text x="776" y="466" font-size="14" fill="#D5DAFF" font-weight="400" text-anchor="start">Not sure, please check</text>
+<rect x="776" y="490" width="88" height="48" rx="10" fill="#FFB053" stroke="#FFB053" stroke-width="2.5" />
+<text x="820" y="521" font-size="18" fill="#131313" font-weight="700" text-anchor="middle">Yes</text>
+<rect x="876" y="490" width="88" height="48" rx="10" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="920" y="521" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">No</text>
+<text x="1110" y="215" font-size="18" fill="#fff" font-weight="700" text-anchor="start">Bank of Baroda</text>
+<rect x="1110" y="242" width="26" height="26" rx="5" fill="none" stroke="#fff" stroke-width="2.5" />
+<path d="M1115 255l7 8 14-18" fill="none" stroke="#FFB053" stroke-width="4"/>
+<text x="1148" y="262" font-size="17" fill="#fff" font-weight="400" text-anchor="start">Claim form drafted</text>
+<rect x="1110" y="290" width="26" height="26" rx="5" fill="none" stroke="#fff" stroke-width="2.5" />
+<path d="M1115 303l7 8 14-18" fill="none" stroke="#FFB053" stroke-width="4"/>
+<text x="1148" y="310" font-size="17" fill="#fff" font-weight="400" text-anchor="start">FD receipt</text>
+<rect x="1110" y="338" width="26" height="26" rx="5" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="1148" y="358" font-size="17" fill="#FFB053" font-weight="400" text-anchor="start">Death certificate</text>
+<rect x="1110" y="386" width="26" height="26" rx="5" fill="none" stroke="#fff" stroke-width="2.5" />
+<text x="1148" y="406" font-size="17" fill="#FFB053" font-weight="400" text-anchor="start">Your ID proof</text>
+<text x="1110" y="462" font-size="18" fill="#FFB053" font-weight="700" text-anchor="start">2 papers missing</text>
+<text x="1110" y="490" font-size="16" fill="#D5DAFF" font-weight="400" text-anchor="start">You check and sign.</text>
+<rect x="1110" y="520" width="200" height="50" rx="10" fill="#FFB053" stroke="#FFB053" stroke-width="2.5" />
+<text x="1210" y="552" font-size="19" fill="#131313" font-weight="700" text-anchor="middle">Download</text>
+<path d="M190 612v28" stroke="#FFB053" stroke-width="3" stroke-dasharray="5 5"/>
+<rect x="60" y="650" width="260" height="84" rx="10" fill="none" stroke="#FFB053" stroke-width="2.5" />
+<text x="190" y="686" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">Sarvam Document AI</text>
+<text x="190" y="714" font-size="16" fill="#D5DAFF" font-weight="400" text-anchor="middle">reads each paper</text>
+<path d="M530 612v28" stroke="#FFB053" stroke-width="3" stroke-dasharray="5 5"/>
+<rect x="400" y="650" width="260" height="84" rx="10" fill="none" stroke="#FFB053" stroke-width="2.5" />
+<text x="530" y="686" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">Document AI + Python</text>
+<text x="530" y="714" font-size="16" fill="#D5DAFF" font-weight="400" text-anchor="middle">fields and totals</text>
+<path d="M870 612v28" stroke="#FFB053" stroke-width="3" stroke-dasharray="5 5"/>
+<rect x="740" y="650" width="260" height="84" rx="10" fill="none" stroke="#FFB053" stroke-width="2.5" />
+<text x="870" y="686" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">Sarvam Prism + Python</text>
+<text x="870" y="714" font-size="16" fill="#D5DAFF" font-weight="400" text-anchor="middle">asks when unsure</text>
+<path d="M1210 612v28" stroke="#FFB053" stroke-width="3" stroke-dasharray="5 5"/>
+<rect x="1080" y="650" width="260" height="84" rx="10" fill="none" stroke="#FFB053" stroke-width="2.5" />
+<text x="1210" y="686" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">Sarvam 105B + RBI rules</text>
+<text x="1210" y="714" font-size="16" fill="#D5DAFF" font-weight="400" text-anchor="middle">drafts, you decide</text>
+<text x="700" y="776" font-size="17" fill="#D5DAFF" font-weight="400" text-anchor="middle">Rough sketch. Sample data only. Petti never files a claim by itself.</text>
+</svg>
